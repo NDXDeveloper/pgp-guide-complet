@@ -1,18 +1,18 @@
 # Guide Complet de PGP/GPG : Sécurité des Communications Chiffrées
 
 ## Table des matières
-- [1. Introduction à PGP/GPG](#1-introduction-à-pgpgpg)
+- [1. Introduction à PGP/GPG](#1-introduction-%C3%A0-pgpgpg)
 - [2. Installation et Configuration de Base](#2-installation-et-configuration-de-base)
-- [3. Génération d'une Paire de Clés Sécurisée](#3-génération-dune-paire-de-clés-sécurisée)
+- [3. Génération d'une Paire de Clés Sécurisée](#3-g%C3%A9n%C3%A9ration-dune-paire-de-cl%C3%A9s-s%C3%A9curis%C3%A9e)
 - [4. Chiffrement de Messages](#4-chiffrement-de-messages)
-- [5. Déchiffrement de Messages](#5-déchiffrement-de-messages)
-- [6. Signature Numérique](#6-signature-numérique)
-- [7. Vérification de Signatures](#7-vérification-de-signatures)
-- [8. Gestion des Clés (Import/Export)](#8-gestion-des-clés-importexport)
-- [9. Certificat de Révocation](#9-certificat-de-révocation)
-- [10. Transfert de Clés entre Machines](#10-transfert-de-clés-entre-machines)
-- [11. Bonnes Pratiques et Sécurité](#11-bonnes-pratiques-et-sécurité)
-- [12. FAQ et Dépannage](#12-faq-et-dépannage)
+- [5. Déchiffrement de Messages](#5-d%C3%A9chiffrement-de-messages)
+- [6. Signature Numérique](#6-signature-num%C3%A9rique)
+- [7. Vérification de Signatures](#7-v%C3%A9rification-de-signatures)
+- [8. Gestion des Clés (Import/Export)](#8-gestion-des-cl%C3%A9s-importexport)
+- [9. Certificat de Révocation](#9-certificat-de-r%C3%A9vocation)
+- [10. Transfert de Clés entre Machines](#10-transfert-de-cl%C3%A9s-entre-machines)
+- [11. Bonnes Pratiques et Sécurité](#11-bonnes-pratiques-et-s%C3%A9curit%C3%A9)
+- [12. FAQ et Dépannage](#12-faq-et-d%C3%A9pannage)
 
 ---
 

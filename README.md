@@ -1,20 +1,20 @@
-# 🔐 Guide Complet de PGP/GPG en Français
+# 🔐 Guide Complet de PGP/GPG
 
 [![License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Security](https://img.shields.io/badge/security-vetted-brightgreen.svg)](SECURITY.md)
 
-**Guide pratique et complet pour maîtriser PGP/GPG sous Linux (Kubuntu/Ubuntu)**
+**Guide pratique pour maîtriser PGP/GPG sous Linux (Kubuntu/Ubuntu)**
 
 ---
 
 ## 📋 Table des matières
 - [🚀 Introduction](#-introduction)
 - [🔧 Installation](#-installation)
-- [🔑 Génération de clés](#-génération-de-clés)
+- [🔑 Génération de clés](#-g%C3%A9n%C3%A9ration-de-cl%C3%A9s)
 - [📧 Chiffrement de messages](#-chiffrement-de-messages)
-- [✅ Signature numérique](#-signature-numérique)
-- [🔄 Import/Export de clés](#-importexport-de-clés)
-- [⚠️ Certificat de révocation](#️-certificat-de-révocation)
+- [✅ Signature numérique](#-signature-num%C3%A9rique)
+- [🔄 Import/Export de clés](#-importexport-de-cl%C3%A9s)
+- [⚠️ Certificat de révocation](#%EF%B8%8F-certificat-de-r%C3%A9vocation)
 - [💡 Bonnes pratiques](#-bonnes-pratiques)
 - [❓ FAQ](#-faq)
 
@@ -173,10 +173,6 @@ gpg --output revoke.asc --gen-revoke NDXDev@gmail.com
 **R:** Oui ! Voyez [Gpg4win](https://www.gpg4win.org/) pour Windows et [GPG Suite](https://gpgtools.org/) pour macOS.
 
 ---
-
-## 🛡️ Sécurité
-
-Des vulnérabilités de sécurité ? Voir [SECURITY.md](SECURITY.md).
 
 ## 📄 Licence
 
