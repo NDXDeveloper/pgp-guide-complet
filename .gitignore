@@ -1,0 +1,43 @@
+# Fichiers GPG sensibles
+*.asc
+*.sig
+*.gpg
+*private*
+*secret*
+*revocation*
+
+# Fichiers temporaires
+*.tmp
+*.temp
+*~
+
+# Dossiers système
+.DS_Store
+Thumbs.db
+
+# Fichiers d'édition
+*.swp
+*.swo
+*.swn
+
+# Sauvegardes
+backup/
+backups/
+*.bak
+*.backup
+
+# Environnements virtuels
+venv/
+env/
+.venv/
+.virtualenv/
+
+# IDE spécifiques
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Logs
+*.log
+logs/
